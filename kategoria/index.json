@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Sat, 28 Nov 2026 11:50:12 GMT",
- "termek_osszesen": 23843,
+ "feed_frissitve": "Sun, 29 Nov 2026 11:50:12 GMT",
+ "termek_osszesen": 23841,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -27,7 +27,7 @@
    "kategoria": "Munkaruházat, védőfelszerelés",
    "fokategoria": "Barkács",
    "slug": "munkaruhazat-vedofelszereles",
-   "osszes": 197,
+   "osszes": 196,
    "kirakva": 12
   },
   {
@@ -41,7 +41,7 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 719,
+   "osszes": 718,
    "kirakva": 12
   },
   {
