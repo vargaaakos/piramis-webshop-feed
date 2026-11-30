@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Sun, 29 Nov 2026 11:50:12 GMT",
- "termek_osszesen": 23841,
+ "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
+ "termek_osszesen": 23837,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -13,14 +13,14 @@
    "kategoria": "Festés",
    "fokategoria": "Barkács",
    "slug": "festes",
-   "osszes": 407,
+   "osszes": 406,
    "kirakva": 12
   },
   {
    "kategoria": "Kerti- és kéziszerszám",
    "fokategoria": "Barkács",
    "slug": "kerti-es-keziszerszam",
-   "osszes": 364,
+   "osszes": 365,
    "kirakva": 12
   },
   {
@@ -41,7 +41,7 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 718,
+   "osszes": 717,
    "kirakva": 12
   },
   {
@@ -83,7 +83,7 @@
    "kategoria": "Laminált padló, kiegészítő",
    "fokategoria": "Belsőépítészet",
    "slug": "laminalt-padlo-kiegeszito",
-   "osszes": 47,
+   "osszes": 48,
    "kirakva": 12
   },
   {
@@ -265,7 +265,7 @@
    "kategoria": "Tetőtéri ablak, tetőtéri ablak kiegészítő",
    "fokategoria": "Nyílászáró",
    "slug": "tetoteri-ablak-tetoteri-ablak-kiegeszito",
-   "osszes": 453,
+   "osszes": 451,
    "kirakva": 12
   },
   {
@@ -286,7 +286,7 @@
    "kategoria": "Szigetelés",
    "fokategoria": "Építőanyag",
    "slug": "szigeteles",
-   "osszes": 1041,
+   "osszes": 1039,
    "kirakva": 12
   },
   {
