@@ -2,9 +2,9 @@
  "kategoria": "Tetőfedés",
  "fokategoria": "Építőanyag",
  "slug": "tetofedes",
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
- "osszes_termek": 3271,
- "raktaron": 421,
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
+ "osszes_termek": 2955,
+ "raktaron": 400,
  "termekek": [
   {
    "id": "ECX-BB-LS4-BD70",
@@ -16,11 +16,11 @@
    "marka": "Egyéb"
   },
   {
-   "id": "UH-033055",
-   "nev": "Bramac Római Novo alapcserép rubinvörös",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-033055-1_rvboshkz.jpg?v=3",
-   "link": "https://epitoanyag.hu/bramac-romai-novo-alapcserep-rubinvoros-pVUgtMDMzMDU1",
-   "ar": "22 000 Ft",
+   "id": "UH-491130",
+   "nev": "Bramac Tegalit Star alapcserép platina",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-491130-1_u7p7n3bt.jpg?v=3",
+   "link": "https://epitoanyag.hu/bramac-tegalit-star-alapcserep-platina-pVUgtNDkxMTMw",
+   "ar": "27 600 Ft",
    "akcios_ar": "",
    "marka": "BMI Bramac"
   },
@@ -88,29 +88,29 @@
    "marka": "Leier"
   },
   {
-   "id": "UH-033780",
-   "nev": "Bramac Membrán 100 2S belső oldali párazáró tetőfólia két ragasztósávval 148 g, 75 m2",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-032694_1n95jvaw.jpg?v=3",
-   "link": "https://epitoanyag.hu/bramac-membran-100-2s-belso-oldali-parazaro-tetofolia-ket-ragasztosavval-148-g-75-m2-pVUgtMDMzNzgw",
-   "ar": "102 000 Ft",
-   "akcios_ar": "",
-   "marka": "BMI Bramac"
-  },
-  {
-   "id": "UH-108419",
-   "nev": "swissporTON Hortobágy alapcserép natúrvörös",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-108419_3brz21b6.jpg?v=3",
-   "link": "https://epitoanyag.hu/swissporton-hortobagy-alapcserep-naturvoros-pVUgtMTA4NDE5",
-   "ar": "345 Ft",
-   "akcios_ar": "",
-   "marka": "swissporTON"
-  },
-  {
    "id": "UH-728144",
    "nev": "Dörken Delta XX Plus Strong páraáteresztő tetőfólia, hálóerősítéssel, két ragasztósávval 180 g/m²",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-728144_q8p8b4zt.png?v=3",
    "link": "https://epitoanyag.hu/dorken-delta-xx-plus-strong-paraatereszto-tetofolia-haloerositessel-ket-ragasztosavval-180-gm-pVUgtNzI4MTQ0",
    "ar": "93 000 Ft",
+   "akcios_ar": "",
+   "marka": "Dörken"
+  },
+  {
+   "id": "UH-543395",
+   "nev": "Terrán Danubia alapcserép ColorSystem barna",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ren-b_nx90r8fr.png?v=3",
+   "link": "https://epitoanyag.hu/terran-danubia-alapcserep-colorsystem-barna-pVUgtNTQzMzk1",
+   "ar": "15 750 Ft",
+   "akcios_ar": "",
+   "marka": "Terrán"
+  },
+  {
+   "id": "UH-728147",
+   "nev": "Dörken Delta XX Plus Universal páraáteresztő tetőfólia, két ragasztósávval 150 g/m²",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-728147_e5zp8uh4.png?v=3",
+   "link": "https://epitoanyag.hu/dorken-delta-xx-plus-universal-paraatereszto-tetofolia-ket-ragasztosavval-150-gm-pVUgtNzI4MTQ3",
+   "ar": "78 000 Ft",
    "akcios_ar": "",
    "marka": "Dörken"
   }

@@ -2,9 +2,9 @@
  "kategoria": "Vízelvezetés",
  "fokategoria": "Kert",
  "slug": "vizelvezetes",
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
- "osszes_termek": 312,
- "raktaron": 65,
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
+ "osszes_termek": 226,
+ "raktaron": 54,
  "termekek": [
   {
    "id": "MA017",
@@ -34,11 +34,11 @@
    "marka": "Valplast"
   },
   {
-   "id": "UH-044651",
-   "nev": "Aco Self Euroline folyóka öntöttvas ráccsal 0,5 m",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-044651_yr0l66yj.jpg?v=3",
-   "link": "https://epitoanyag.hu/aco-self-euroline-folyoka-ontottvas-raccsal-05-m-pVUgtMDQ0NjUx",
-   "ar": "17 640 Ft",
+   "id": "UH-761711",
+   "nev": "Aco SELF EuroLine2 folyóka DN 110 függőleges kivezetéssel, horganyzott acél ráccsal 1 m",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-044650_9kwieruk.jpg?v=2",
+   "link": "https://epitoanyag.hu/aco-self-euroline2-folyoka-dn-110-fuggoleges-kivezetessel-horganyzott-acel-raccsal-1-m-pVUgtNzYxNzEx",
+   "ar": "21 715 Ft",
    "akcios_ar": "",
    "marka": "ACO"
   },
@@ -52,11 +52,11 @@
    "marka": "Egyéb"
   },
   {
-   "id": "UH-044709",
-   "nev": "Aco Self Euroline homloklap",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-044709_7zam132m.jpg?v=3",
-   "link": "https://epitoanyag.hu/aco-self-euroline-homloklap-pVUgtMDQ0NzA5",
-   "ar": "4 450 Ft",
+   "id": "UH-761705",
+   "nev": "Aco SELF EuroLine2 folyóka horganyzott acél ráccsal 1 m",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-044649_g480xbns.jpg?v=2",
+   "link": "https://epitoanyag.hu/aco-self-euroline2-folyoka-horganyzott-acel-raccsal-1-m-pVUgtNzYxNzA1",
+   "ar": "11 590 Ft",
    "akcios_ar": "",
    "marka": "ACO"
   },
@@ -70,13 +70,13 @@
    "marka": "Valplast"
   },
   {
-   "id": "UH-044710",
-   "nev": "Aco Self Euroline homloklap csőcsonkkal",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-044710_dpu6ghag.jpg?v=3",
-   "link": "https://epitoanyag.hu/aco-self-euroline-homloklap-csocsonkkal-pVUgtMDQ0NzEw",
-   "ar": "8 265 Ft",
+   "id": "UH-353488",
+   "nev": "NOR műanyag folyóka 13x15x100 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-353488-2_5leest6t.jpg?v=3",
+   "link": "https://epitoanyag.hu/nor-muanyag-folyoka-13x15x100-cm-pVUgtMzUzNDg4",
+   "ar": "4 890 Ft",
    "akcios_ar": "",
-   "marka": "ACO"
+   "marka": "Egyéb"
   },
   {
    "id": "UH-761362",
@@ -88,13 +88,13 @@
    "marka": "Valplast"
   },
   {
-   "id": "UH-761711",
-   "nev": "Aco SELF EuroLine2 folyóka DN 110 függőleges kivezetéssel, horganyzott acél ráccsal 1 m",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-044650_9kwieruk.jpg?v=2",
-   "link": "https://epitoanyag.hu/aco-self-euroline2-folyoka-dn-110-fuggoleges-kivezetessel-horganyzott-acel-raccsal-1-m-pVUgtNzYxNzEx",
-   "ar": "21 715 Ft",
+   "id": "UH-349906",
+   "nev": "Rögzítő elem NOR 13 cm-es folyókához",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-349906_254soflp.jpg?v=3",
+   "link": "https://epitoanyag.hu/rogzito-elem-nor-13-cm-es-folyokahoz-pVUgtMzQ5OTA2",
+   "ar": "385 Ft",
    "akcios_ar": "",
-   "marka": "ACO"
+   "marka": "Egyéb"
   },
   {
    "id": "UH-761363",
@@ -106,13 +106,13 @@
    "marka": "Valplast"
   },
   {
-   "id": "UH-761705",
-   "nev": "Aco SELF EuroLine2 folyóka horganyzott acél ráccsal 1 m",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-044649_g480xbns.jpg?v=2",
-   "link": "https://epitoanyag.hu/aco-self-euroline2-folyoka-horganyzott-acel-raccsal-1-m-pVUgtNzYxNzA1",
-   "ar": "11 590 Ft",
+   "id": "UH-761358",
+   "nev": "Valplast KG PVC végelzáró 110 mm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-761358_g8m8uhon.jpg?v=3",
+   "link": "https://epitoanyag.hu/valplast-kg-pvc-vegelzaro-110-mm-pVUgtNzYxMzU4",
+   "ar": "255 Ft",
    "akcios_ar": "",
-   "marka": "ACO"
+   "marka": "Valplast"
   }
  ]
 }

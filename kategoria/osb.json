@@ -2,9 +2,9 @@
  "kategoria": "OSB",
  "fokategoria": "Faanyag",
  "slug": "osb",
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
  "osszes_termek": 10,
- "raktaron": 10,
+ "raktaron": 8,
  "termekek": [
   {
    "id": "OSB10",
@@ -52,15 +52,6 @@
    "marka": "Egyéb"
   },
   {
-   "id": "OSB8",
-   "nev": "OSB3 háncslap 8 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/osb15_jnvov4vp.jpg?v=3",
-   "link": "https://epitoanyag.hu/osb3-hancslap-8-mm-pT1NCOA_eq2",
-   "ar": "5 560 Ft",
-   "akcios_ar": "",
-   "marka": "Egyéb"
-  },
-  {
    "id": "OSB12NF675",
    "nev": "OSB3 háncslap nútféderes 12 mm",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/osb12nf675_jnabhim0.jpg?v=3",
@@ -84,15 +75,6 @@
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/osb18nf675_atptnwrm.jpg?v=3",
    "link": "https://epitoanyag.hu/osb3-hancslap-nutfederes-18-mm-pT1NCMThORjY3NQ_eq2",
    "ar": "6 370 Ft",
-   "akcios_ar": "",
-   "marka": "Egyéb"
-  },
-  {
-   "id": "OSB22NF",
-   "nev": "OSB3 háncslap nútféderes 22 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/osb22nf_6yptlgnt.jpg?v=3",
-   "link": "https://epitoanyag.hu/osb3-hancslap-nutfederes-22-mm-pT1NCMjJORg_eq2",
-   "ar": "7 790 Ft",
    "akcios_ar": "",
    "marka": "Egyéb"
   }

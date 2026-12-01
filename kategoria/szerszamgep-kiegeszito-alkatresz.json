@@ -2,25 +2,16 @@
  "kategoria": "Szerszámgép kiegészítő alkatrész",
  "fokategoria": "Barkács",
  "slug": "szerszamgep-kiegeszito-alkatresz",
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
- "osszes_termek": 10,
- "raktaron": 10,
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
+ "osszes_termek": 8,
+ "raktaron": 8,
  "termekek": [
   {
-   "id": "UH-229890",
-   "nev": "Csempelyukfúró készlet",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-229890_uprxxwo1.png?v=3",
-   "link": "https://epitoanyag.hu/csempelyukfuro-keszlet-pVUgtMjI5ODkw",
-   "ar": "3 500 Ft",
-   "akcios_ar": "",
-   "marka": "Egyéb"
-  },
-  {
-   "id": "UH-230060",
-   "nev": "Fugakaparó tartalék penge vídiás",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-230060_pahe40n7.png?v=3",
-   "link": "https://epitoanyag.hu/fugakaparo-tartalek-penge-vidias-pVUgtMjMwMDYw",
-   "ar": "590 Ft",
+   "id": "UH-492950",
+   "nev": "Gyémántfúró sarokcsiszolóhoz M14-es menettel, 35 mm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-492950-masolata-masolata-2_sxsq2y77.png?v=3",
+   "link": "https://epitoanyag.hu/gyemantfuro-sarokcsiszolohoz-m14-es-menettel-35-mm-pVUgtNDkyOTUw",
+   "ar": "9 370 Ft",
    "akcios_ar": "",
    "marka": "Egyéb"
   },
@@ -34,20 +25,11 @@
    "marka": "Makita"
   },
   {
-   "id": "UH-250305",
-   "nev": "Makita vágótárcsa inox, 230 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-250305_l7bomgk3.jpg?v=3",
-   "link": "https://epitoanyag.hu/makita-vagotarcsa-inox-230-mm-pVUgtMjUwMzA1",
-   "ar": "910 Ft",
-   "akcios_ar": "",
-   "marka": "Makita"
-  },
-  {
-   "id": "UH-492950",
-   "nev": "Gyémántfúró sarokcsiszolóhoz M14-es menettel, 35 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-492950-masolata-masolata-2_sxsq2y77.png?v=3",
-   "link": "https://epitoanyag.hu/gyemantfuro-sarokcsiszolohoz-m14-es-menettel-35-mm-pVUgtNDkyOTUw",
-   "ar": "9 370 Ft",
+   "id": "UH-528612",
+   "nev": "Gyémántfúró sarokcsiszolóhoz M14-es menettel, 67 mm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-528612_fzncjr25.png?v=3",
+   "link": "https://epitoanyag.hu/gyemantfuro-sarokcsiszolohoz-m14-es-menettel-67-mm-pVUgtNTI4NjEy",
+   "ar": "17 940 Ft",
    "akcios_ar": "",
    "marka": "Egyéb"
   },
@@ -61,6 +43,15 @@
    "marka": "Hikoki"
   },
   {
+   "id": "UH-250305",
+   "nev": "Makita vágótárcsa inox, 230 mm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-250305_l7bomgk3.jpg?v=3",
+   "link": "https://epitoanyag.hu/makita-vagotarcsa-inox-230-mm-pVUgtMjUwMzA1",
+   "ar": "910 Ft",
+   "akcios_ar": "",
+   "marka": "Makita"
+  },
+  {
    "id": "UH-493017",
    "nev": "Vágótárcsa fémhez 1x125 mm",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-493018_gco2xjdp.jpg?v=3",
@@ -68,15 +59,6 @@
    "ar": "380 Ft",
    "akcios_ar": "",
    "marka": "Hikoki"
-  },
-  {
-   "id": "UH-528612",
-   "nev": "Gyémántfúró sarokcsiszolóhoz M14-es menettel, 67 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-528612_fzncjr25.png?v=3",
-   "link": "https://epitoanyag.hu/gyemantfuro-sarokcsiszolohoz-m14-es-menettel-67-mm-pVUgtNTI4NjEy",
-   "ar": "17 940 Ft",
-   "akcios_ar": "",
-   "marka": "Egyéb"
   },
   {
    "id": "UH-127230",

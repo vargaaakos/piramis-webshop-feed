@@ -2,9 +2,9 @@
  "kategoria": "Munkaruházat, védőfelszerelés",
  "fokategoria": "Barkács",
  "slug": "munkaruhazat-vedofelszereles",
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
- "osszes_termek": 196,
- "raktaron": 195,
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
+ "osszes_termek": 195,
+ "raktaron": 194,
  "termekek": [
   {
    "id": "MGT-ALB-647502-38",
@@ -52,11 +52,11 @@
    "marka": "Milwaukee"
   },
   {
-   "id": "UH-285922",
-   "nev": "Flexibilis térdpárna, 2 pántos",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-285922_x4538ife.png?v=3",
-   "link": "https://epitoanyag.hu/flexibilis-terdparna-2-pantos-pVUgtMjg1OTIy",
-   "ar": "7 780 Ft",
+   "id": "UH-519015",
+   "nev": "Munkavédelmi kesztyű nyári, latex mártott 10-es",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-519015_3fgqlt4f.jpg?v=3",
+   "link": "https://epitoanyag.hu/munkavedelmi-kesztyu-nyari-latex-martott-10-es-pVUgtNTE5MDE1",
+   "ar": "570 Ft",
    "akcios_ar": "",
    "marka": "Egyéb"
   },

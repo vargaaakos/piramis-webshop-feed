@@ -1,13 +1,13 @@
 {
- "feed_frissitve": "Mon, 30 Nov 2026 13:50:12 GMT",
- "termek_osszesen": 23837,
+ "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
+ "termek_osszesen": 23260,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
    "fokategoria": "Barkács",
    "slug": "egyeb-barkacsaru",
-   "osszes": 6,
-   "kirakva": 6
+   "osszes": 5,
+   "kirakva": 5
   },
   {
    "kategoria": "Festés",
@@ -20,14 +20,14 @@
    "kategoria": "Kerti- és kéziszerszám",
    "fokategoria": "Barkács",
    "slug": "kerti-es-keziszerszam",
-   "osszes": 365,
+   "osszes": 364,
    "kirakva": 12
   },
   {
    "kategoria": "Munkaruházat, védőfelszerelés",
    "fokategoria": "Barkács",
    "slug": "munkaruhazat-vedofelszereles",
-   "osszes": 196,
+   "osszes": 195,
    "kirakva": 12
   },
   {
@@ -41,15 +41,15 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 717,
+   "osszes": 704,
    "kirakva": 12
   },
   {
    "kategoria": "Szerszámgép kiegészítő alkatrész",
    "fokategoria": "Barkács",
    "slug": "szerszamgep-kiegeszito-alkatresz",
-   "osszes": 10,
-   "kirakva": 10
+   "osszes": 8,
+   "kirakva": 8
   },
   {
    "kategoria": "Villamosság",
@@ -62,7 +62,7 @@
    "kategoria": "Csempe, járólap, falburkolat",
    "fokategoria": "Belsőépítészet",
    "slug": "csempe-jarolap-falburkolat",
-   "osszes": 250,
+   "osszes": 248,
    "kirakva": 12
   },
   {
@@ -76,7 +76,7 @@
    "kategoria": "Gipszkarton, gipszkarton rendszer",
    "fokategoria": "Belsőépítészet",
    "slug": "gipszkarton-gipszkarton-rendszer",
-   "osszes": 335,
+   "osszes": 310,
    "kirakva": 12
   },
   {
@@ -126,7 +126,7 @@
    "fokategoria": "Faanyag",
    "slug": "osb",
    "osszes": 10,
-   "kirakva": 10
+   "kirakva": 8
   },
   {
    "kategoria": "Stafni, tetőléc",
@@ -188,28 +188,28 @@
    "kategoria": "Kerítés és falak",
    "fokategoria": "Kert",
    "slug": "kerites-es-falak",
-   "osszes": 209,
+   "osszes": 206,
    "kirakva": 12
   },
   {
    "kategoria": "Lábtörlők, rácsok",
    "fokategoria": "Kert",
    "slug": "labtorlok-racsok",
-   "osszes": 26,
+   "osszes": 20,
    "kirakva": 0
   },
   {
    "kategoria": "Növényápolás, kertgondozás",
    "fokategoria": "Kert",
    "slug": "novenyapolas-kertgondozas",
-   "osszes": 58,
+   "osszes": 57,
    "kirakva": 12
   },
   {
    "kategoria": "Térburkolat",
    "fokategoria": "Kert",
    "slug": "terburkolat",
-   "osszes": 1107,
+   "osszes": 1103,
    "kirakva": 12
   },
   {
@@ -223,7 +223,7 @@
    "kategoria": "Vízelvezetés",
    "fokategoria": "Kert",
    "slug": "vizelvezetes",
-   "osszes": 312,
+   "osszes": 226,
    "kirakva": 12
   },
   {
@@ -237,8 +237,8 @@
    "kategoria": "Fénycsatorna",
    "fokategoria": "Nyílászáró",
    "slug": "fenycsatorna",
-   "osszes": 11,
-   "kirakva": 2
+   "osszes": 4,
+   "kirakva": 0
   },
   {
    "kategoria": "Homlokzati nyílászáró kiegészítő",
@@ -252,20 +252,20 @@
    "fokategoria": "Nyílászáró",
    "slug": "padlasfeljaro",
    "osszes": 14,
-   "kirakva": 6
+   "kirakva": 5
   },
   {
    "kategoria": "Tetőkijárat, tetőkibúvó",
    "fokategoria": "Nyílászáró",
    "slug": "tetokijarat-tetokibuvo",
-   "osszes": 23,
-   "kirakva": 3
+   "osszes": 17,
+   "kirakva": 1
   },
   {
    "kategoria": "Tetőtéri ablak, tetőtéri ablak kiegészítő",
    "fokategoria": "Nyílászáró",
    "slug": "tetoteri-ablak-tetoteri-ablak-kiegeszito",
-   "osszes": 451,
+   "osszes": 387,
    "kirakva": 12
   },
   {
@@ -286,14 +286,14 @@
    "kategoria": "Szigetelés",
    "fokategoria": "Építőanyag",
    "slug": "szigeteles",
-   "osszes": 1039,
+   "osszes": 1032,
    "kirakva": 12
   },
   {
    "kategoria": "Tetőfedés",
    "fokategoria": "Építőanyag",
    "slug": "tetofedes",
-   "osszes": 3271,
+   "osszes": 2955,
    "kirakva": 12
   },
   {
@@ -307,14 +307,14 @@
    "kategoria": "Vakolat, csemperagasztó, habarcs, cement, szilikon",
    "fokategoria": "Építőanyag",
    "slug": "vakolat-csemperagaszto-habarcs-cement-szilikon",
-   "osszes": 13663,
+   "osszes": 13632,
    "kirakva": 12
   },
   {
    "kategoria": "Zsalukő",
    "fokategoria": "Építőanyag",
    "slug": "zsaluko",
-   "osszes": 27,
+   "osszes": 26,
    "kirakva": 12
   },
   {
