@@ -2,10 +2,19 @@
  "kategoria": "Egyéb barkácsáru",
  "fokategoria": "Barkács",
  "slug": "egyeb-barkacsaru",
- "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
- "osszes_termek": 5,
- "raktaron": 5,
+ "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
+ "osszes_termek": 6,
+ "raktaron": 6,
  "termekek": [
+  {
+   "id": "UH-229893",
+   "nev": "Csempemágnes",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-229893_zkicp8mj.png?v=3",
+   "link": "https://epitoanyag.hu/csempemagnes-pVUgtMjI5ODkz",
+   "ar": "2 140 Ft",
+   "akcios_ar": "",
+   "marka": "Egyéb"
+  },
   {
    "id": "FS240",
    "nev": "Hullámpapír 1 m széles",

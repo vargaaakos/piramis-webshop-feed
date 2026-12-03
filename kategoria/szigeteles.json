@@ -2,9 +2,9 @@
  "kategoria": "Szigetelés",
  "fokategoria": "Építőanyag",
  "slug": "szigeteles",
- "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
- "osszes_termek": 1032,
- "raktaron": 246,
+ "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
+ "osszes_termek": 1038,
+ "raktaron": 248,
  "termekek": [
   {
    "id": "UH-816976",
@@ -52,22 +52,22 @@
    "marka": "Egyéb"
   },
   {
-   "id": "UH-359646",
-   "nev": "Dörken Berner beütőék 5x50 mm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-359646_1lmvdg8r.png?v=3",
-   "link": "https://epitoanyag.hu/dorken-berner-beutoek-5x50-mm-pVUgtMzU5NjQ2",
-   "ar": "60 Ft",
+   "id": "UH-042814",
+   "nev": "Aco perforált FF Drain cső D100",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-042814_ruzh4fp0.jpg?v=3",
+   "link": "https://epitoanyag.hu/aco-perforalt-ff-drain-cso-d100-pVUgtMDQyODE0",
+   "ar": "67 000 Ft",
    "akcios_ar": "",
-   "marka": "Dörken"
+   "marka": "ACO"
   },
   {
-   "id": "UH-805223",
-   "nev": "Izobud Izobit GV35 oxidált bitumenes vízszigetelő lemez 10 m2",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-350725_0xicz44j.jpg?v=3",
-   "link": "https://epitoanyag.hu/izobud-izobit-gv35-oxidalt-bitumenes-vizszigetelo-lemez-10-m2-pVUgtODA1MjIz",
-   "ar": "11 470 Ft",
+   "id": "UH-754731",
+   "nev": "Dörken Delta-Vízszintes Falszigetelés 25 cm x 25 m",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-753082_k2ov005q.png?v=3",
+   "link": "https://epitoanyag.hu/dorken-delta-vizszintes-falszigeteles-25-cm-x-25-m-pVUgtNzU0NzMx",
+   "ar": "6 050 Ft",
    "akcios_ar": "",
-   "marka": "Izobud"
+   "marka": "Dörken"
   },
   {
    "id": "UH-710234",

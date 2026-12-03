@@ -2,9 +2,9 @@
  "kategoria": "Vakolat, csemperagasztó, habarcs, cement, szilikon",
  "fokategoria": "Építőanyag",
  "slug": "vakolat-csemperagaszto-habarcs-cement-szilikon",
- "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
- "osszes_termek": 13632,
- "raktaron": 296,
+ "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
+ "osszes_termek": 13663,
+ "raktaron": 311,
  "termekek": [
   {
    "id": "UH-518826",
@@ -16,15 +16,6 @@
    "marka": "Mapei"
   },
   {
-   "id": "UH-089560",
-   "nev": "Mapei Mapepur Cleaner purhab tisztító 500 ml",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-089560_bzy5tylo.png?v=3",
-   "link": "https://epitoanyag.hu/mapei-mapepur-cleaner-purhab-tisztito-500-ml-pVUgtMDg5NTYw",
-   "ar": "3 530 Ft",
-   "akcios_ar": "",
-   "marka": "Mapei"
-  },
-  {
    "id": "UH-675544",
    "nev": "Baumit Finish Expert Prémium beltéri glett 20 kg",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-xim0041972pngpagespeedicznkaxnsqgk_jzyqedf5.png?v=3",
@@ -32,6 +23,15 @@
    "ar": "7 990 Ft",
    "akcios_ar": "",
    "marka": "Baumit"
+  },
+  {
+   "id": "UH-089560",
+   "nev": "Mapei Mapepur Cleaner purhab tisztító 500 ml",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-089560_bzy5tylo.png?v=3",
+   "link": "https://epitoanyag.hu/mapei-mapepur-cleaner-purhab-tisztito-500-ml-pVUgtMDg5NTYw",
+   "ar": "3 530 Ft",
+   "akcios_ar": "",
+   "marka": "Mapei"
   },
   {
    "id": "UH-035639",
@@ -70,13 +70,13 @@
    "marka": "DUNA-DRÁVA CEMENT"
   },
   {
-   "id": "UH-006897",
-   "nev": "Baumit Esztrich E225 40 kg",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-006897_trvvm24j.jpg?v=3",
-   "link": "https://epitoanyag.hu/baumit-esztrich-e225-40-kg-pVUgtMDA2ODk3",
-   "ar": "2 480 Ft",
+   "id": "UH-293288",
+   "nev": "újHÁZ Estrich 40 kg",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/estrich_4lxdz7d9.png?v=3",
+   "link": "https://epitoanyag.hu/ujhaz-estrich-40-kg-pVUgtMjkzMjg4",
+   "ar": "2 110 Ft",
    "akcios_ar": "",
-   "marka": "Baumit"
+   "marka": "ÚjHáz"
   },
   {
    "id": "MÉSZHIDRÁT25",
@@ -106,13 +106,13 @@
    "marka": "Mapei"
   },
   {
-   "id": "UH-089562",
-   "nev": "Mapei Mapepur Roof Foam G ragasztóhab pisztolyos 750 ml",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-089562_nrb1ybem.png?v=3",
-   "link": "https://epitoanyag.hu/mapei-mapepur-roof-foam-g-ragasztohab-pisztolyos-750-ml-pVUgtMDg5NTYy",
-   "ar": "4 975 Ft",
+   "id": "AKN-5274286",
+   "nev": "Dulux Pre-Paint Fine filler készrekevert extra finom glett 1 kg",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/akn-5274286_48vowwmx.jpg?v=3",
+   "link": "https://epitoanyag.hu/dulux-pre-paint-fine-filler-keszrekevert-extra-finom-glett-1-kg-pQUtOLTUyNzQyODY_eq1",
+   "ar": "2 865 Ft",
    "akcios_ar": "",
-   "marka": "Mapei"
+   "marka": "Dulux"
   }
  ]
 }

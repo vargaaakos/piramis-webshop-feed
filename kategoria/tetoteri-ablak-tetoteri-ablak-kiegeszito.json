@@ -2,9 +2,9 @@
  "kategoria": "Tetőtéri ablak, tetőtéri ablak kiegészítő",
  "fokategoria": "Nyílászáró",
  "slug": "tetoteri-ablak-tetoteri-ablak-kiegeszito",
- "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
- "osszes_termek": 387,
- "raktaron": 19,
+ "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
+ "osszes_termek": 451,
+ "raktaron": 38,
  "termekek": [
   {
    "id": "UH-324755",
@@ -61,6 +61,15 @@
    "marka": "Fakro"
   },
   {
+   "id": "UH-205996",
+   "nev": "VELUX DKL 78x160 cm, fehér fényzáró roló",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-205996-3_npzpmuh4.jpg?v=3",
+   "link": "https://epitoanyag.hu/velux-dkl-78x160-cm-feher-fenyzaro-rolo-pVUgtMjA1OTk2",
+   "ar": "45 990 Ft",
+   "akcios_ar": "",
+   "marka": ".VELUX"
+  },
+  {
    "id": "UH-104961",
    "nev": "Fakro FTS-V U2 78x140 cm, billenő fa tetőtéri ablak",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-104961-4_2v2vgt40.jpg?v=3",
@@ -68,6 +77,15 @@
    "ar": "141 590 Ft",
    "akcios_ar": "",
    "marka": "Fakro"
+  },
+  {
+   "id": "UH-205321",
+   "nev": "VELUX DOP 78x140 cm-es csomag: sötétkék fényzáró roló és fekete hővédő roló",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-205321_etv4ftzh.jpg?v=3",
+   "link": "https://epitoanyag.hu/velux-dop-78x140-cm-es-csomag-sotetkek-fenyzaro-rolo-es-fekete-hovedo-rolo-pVUgtMjA1MzIx",
+   "ar": "60 990 Ft",
+   "akcios_ar": "",
+   "marka": ".VELUX"
   },
   {
    "id": "UH-324748",
@@ -79,39 +97,21 @@
    "marka": ".VELUX"
   },
   {
+   "id": "UH-205185",
+   "nev": "VELUX MHL 78 cm-es fekete hővédő roló",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-205185_905ty249.jpg?v=3",
+   "link": "https://epitoanyag.hu/velux-mhl-78-cm-es-fekete-hovedo-rolo-pVUgtMjA1MTg1",
+   "ar": "26 790 Ft",
+   "akcios_ar": "",
+   "marka": ".VELUX"
+  },
+  {
    "id": "UH-324764",
    "nev": "VELUX GLL 1061B 78x140 cm, billenő fa tetőtéri ablak",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-324764-4_vnrrd8oe.jpg?v=3",
    "link": "https://epitoanyag.hu/velux-gll-1061b-78x140-cm-billeno-fa-tetoteri-ablak-pVUgtMzI0NzY0",
    "ar": "168 690 Ft",
    "akcios_ar": "",
-   "marka": ".VELUX"
-  },
-  {
-   "id": "UH-324762",
-   "nev": "VELUX GLL 1061B 78x98 cm, billenő fa tetőtéri ablak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-324762-4_qeo3av79.jpg?v=3",
-   "link": "https://epitoanyag.hu/velux-gll-1061b-78x98-cm-billeno-fa-tetoteri-ablak-pVUgtMzI0NzYy",
-   "ar": "144 990 Ft",
-   "akcios_ar": "",
-   "marka": ".VELUX"
-  },
-  {
-   "id": "UH-324774",
-   "nev": "VELUX GLU 0061 55x78 cm, billenő műanyag tetőtéri ablak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/standard-flying-mf-new_smmttxd9.png?v=3",
-   "link": "https://epitoanyag.hu/velux-glu-0061-55x78-cm-billeno-muanyag-tetoteri-ablak-pVUgtMzI0Nzc0",
-   "ar": "143 790 Ft",
-   "akcios_ar": "",
-   "marka": ".VELUX"
-  },
-  {
-   "id": "UH-324778",
-   "nev": "VELUX GLU 0061 78x118 cm, billenő műanyag tetőtéri ablak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/standard-flying-mf-new_lwb1a9qr.png?v=3",
-   "link": "https://epitoanyag.hu/velux-glu-0061-78x118-cm-billeno-muanyag-tetoteri-ablak-pVUgtMzI0Nzc4",
-   "ar": "189 190 Ft",
-   "akcios_ar": "165 520 Ft",
    "marka": ".VELUX"
   }
  ]

@@ -2,9 +2,9 @@
  "kategoria": "Zsalukő",
  "fokategoria": "Építőanyag",
  "slug": "zsaluko",
- "feed_frissitve": "Tue, 01 Dec 2026 20:50:11 GMT",
- "osszes_termek": 26,
- "raktaron": 18,
+ "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
+ "osszes_termek": 27,
+ "raktaron": 19,
  "termekek": [
   {
    "id": "BETV-VFAL10",
@@ -79,13 +79,13 @@
    "marka": "Leier"
   },
   {
-   "id": "UH-197027",
-   "nev": "Leier zsalukő 20 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-197024_aiu2lwp4.jpg?v=4",
-   "link": "https://epitoanyag.hu/leier-zsaluko-20-cm-pVUgtMTk3MDI3",
-   "ar": "760 Ft",
+   "id": "UH-056827",
+   "nev": "Frühwald zsalukő 25 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-056827_7oavt9uf.jpg?v=4",
+   "link": "https://epitoanyag.hu/fruhwald-zsaluko-25-cm-pVUgtMDU2ODI3",
+   "ar": "1 120 Ft",
    "akcios_ar": "",
-   "marka": "Leier"
+   "marka": "Frühwald"
   },
   {
    "id": "UH-197001",
@@ -97,11 +97,11 @@
    "marka": "Leier"
   },
   {
-   "id": "UH-197034",
-   "nev": "Leier zsalukő 30 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-197034_k502fn5h.jpg?v=4",
-   "link": "https://epitoanyag.hu/leier-zsaluko-30-cm-pVUgtMTk3MDM0",
-   "ar": "990 Ft",
+   "id": "UH-197027",
+   "nev": "Leier zsalukő 20 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-197024_aiu2lwp4.jpg?v=4",
+   "link": "https://epitoanyag.hu/leier-zsaluko-20-cm-pVUgtMTk3MDI3",
+   "ar": "760 Ft",
    "akcios_ar": "",
    "marka": "Leier"
   },
