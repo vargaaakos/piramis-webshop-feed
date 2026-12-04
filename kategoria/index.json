@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Thu, 03 Dec 2026 02:50:12 GMT",
- "termek_osszesen": 23831,
+ "feed_frissitve": "Fri, 04 Dec 2026 03:50:12 GMT",
+ "termek_osszesen": 23834,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -13,7 +13,7 @@
    "kategoria": "Festés",
    "fokategoria": "Barkács",
    "slug": "festes",
-   "osszes": 406,
+   "osszes": 405,
    "kirakva": 12
   },
   {
@@ -293,7 +293,7 @@
    "kategoria": "Tetőfedés",
    "fokategoria": "Építőanyag",
    "slug": "tetofedes",
-   "osszes": 3270,
+   "osszes": 3274,
    "kirakva": 12
   },
   {
