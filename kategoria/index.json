@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Fri, 04 Dec 2026 03:50:12 GMT",
- "termek_osszesen": 23834,
+ "feed_frissitve": "Sat, 05 Dec 2026 11:50:12 GMT",
+ "termek_osszesen": 23829,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -20,7 +20,7 @@
    "kategoria": "Kerti- és kéziszerszám",
    "fokategoria": "Barkács",
    "slug": "kerti-es-keziszerszam",
-   "osszes": 363,
+   "osszes": 360,
    "kirakva": 12
   },
   {
@@ -41,7 +41,7 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 715,
+   "osszes": 714,
    "kirakva": 12
   },
   {
@@ -119,14 +119,14 @@
    "fokategoria": "Faanyag",
    "slug": "lamberia-hajopadlo",
    "osszes": 3,
-   "kirakva": 2
+   "kirakva": 1
   },
   {
    "kategoria": "OSB",
    "fokategoria": "Faanyag",
    "slug": "osb",
    "osszes": 10,
-   "kirakva": 8
+   "kirakva": 9
   },
   {
    "kategoria": "Stafni, tetőléc",
@@ -252,7 +252,7 @@
    "fokategoria": "Nyílászáró",
    "slug": "padlasfeljaro",
    "osszes": 14,
-   "kirakva": 5
+   "kirakva": 4
   },
   {
    "kategoria": "Tetőkijárat, tetőkibúvó",
@@ -265,7 +265,7 @@
    "kategoria": "Tetőtéri ablak, tetőtéri ablak kiegészítő",
    "fokategoria": "Nyílászáró",
    "slug": "tetoteri-ablak-tetoteri-ablak-kiegeszito",
-   "osszes": 451,
+   "osszes": 450,
    "kirakva": 12
   },
   {

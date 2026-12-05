@@ -2,9 +2,9 @@
  "kategoria": "Padlásfeljáró",
  "fokategoria": "Nyílászáró",
  "slug": "padlasfeljaro",
- "feed_frissitve": "Fri, 04 Dec 2026 03:50:12 GMT",
+ "feed_frissitve": "Sat, 05 Dec 2026 11:50:12 GMT",
  "osszes_termek": 14,
- "raktaron": 5,
+ "raktaron": 4,
  "termekek": [
   {
    "id": "UH-105253",
@@ -41,15 +41,6 @@
    "ar": "67 845 Ft",
    "akcios_ar": "",
    "marka": "Optistep"
-  },
-  {
-   "id": "UH-105287",
-   "nev": "Fakro Komfort 70x130 cm padlásfeljáró LWK 305",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/lwk-konfirt_f9hbyc7f.png?v=3",
-   "link": "https://epitoanyag.hu/fakro-komfort-70x130-cm-padlasfeljaro-lwk-305-pVUgtMTA1Mjg3",
-   "ar": "93 500 Ft",
-   "akcios_ar": "",
-   "marka": "Fakro"
   }
  ]
 }

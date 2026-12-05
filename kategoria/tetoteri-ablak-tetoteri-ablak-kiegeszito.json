@@ -2,9 +2,9 @@
  "kategoria": "Tetőtéri ablak, tetőtéri ablak kiegészítő",
  "fokategoria": "Nyílászáró",
  "slug": "tetoteri-ablak-tetoteri-ablak-kiegeszito",
- "feed_frissitve": "Fri, 04 Dec 2026 03:50:12 GMT",
- "osszes_termek": 451,
- "raktaron": 38,
+ "feed_frissitve": "Sat, 05 Dec 2026 11:50:12 GMT",
+ "osszes_termek": 450,
+ "raktaron": 37,
  "termekek": [
   {
    "id": "UH-324755",
@@ -34,13 +34,13 @@
    "marka": ".VELUX"
   },
   {
-   "id": "UH-324753",
-   "nev": "VELUX GLL 1061 78x98 cm, billenő fa tetőtéri ablak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/207-with-stroke-new-3_84uo5fj8.png?v=3",
-   "link": "https://epitoanyag.hu/velux-gll-1061-78x98-cm-billeno-fa-tetoteri-ablak-pVUgtMzI0NzUz",
-   "ar": "144 990 Ft",
-   "akcios_ar": "126 900 Ft",
-   "marka": ".VELUX"
+   "id": "UH-104960",
+   "nev": "Fakro FTS-V U2 78x118 cm, billenő fa tetőtéri ablak",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-104960-4_rx03n30r.jpg?v=3",
+   "link": "https://epitoanyag.hu/fakro-fts-v-u2-78x118-cm-billeno-fa-tetoteri-ablak-pVUgtMTA0OTYw",
+   "ar": "131 410 Ft",
+   "akcios_ar": "",
+   "marka": "Fakro"
   },
   {
    "id": "UH-104385",
@@ -52,13 +52,13 @@
    "marka": "Fakro"
   },
   {
-   "id": "UH-104960",
-   "nev": "Fakro FTS-V U2 78x118 cm, billenő fa tetőtéri ablak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-104960-4_rx03n30r.jpg?v=3",
-   "link": "https://epitoanyag.hu/fakro-fts-v-u2-78x118-cm-billeno-fa-tetoteri-ablak-pVUgtMTA0OTYw",
-   "ar": "131 410 Ft",
-   "akcios_ar": "",
-   "marka": "Fakro"
+   "id": "UH-324753",
+   "nev": "VELUX GLL 1061 78x98 cm, billenő fa tetőtéri ablak",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/207-with-stroke-new-3_84uo5fj8.png?v=3",
+   "link": "https://epitoanyag.hu/velux-gll-1061-78x98-cm-billeno-fa-tetoteri-ablak-pVUgtMzI0NzUz",
+   "ar": "144 990 Ft",
+   "akcios_ar": "126 900 Ft",
+   "marka": ".VELUX"
   },
   {
    "id": "UH-205996",
