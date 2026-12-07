@@ -2,9 +2,9 @@
  "kategoria": "Szigetelés",
  "fokategoria": "Építőanyag",
  "slug": "szigeteles",
- "feed_frissitve": "Sun, 06 Dec 2026 11:50:12 GMT",
- "osszes_termek": 1038,
- "raktaron": 249,
+ "feed_frissitve": "Mon, 07 Dec 2026 13:50:12 GMT",
+ "osszes_termek": 1034,
+ "raktaron": 245,
  "termekek": [
   {
    "id": "UH-816976",
@@ -25,15 +25,6 @@
    "marka": "Ravatherm"
   },
   {
-   "id": "UH-374317",
-   "nev": "Isover Akuplat+ 10 cm üveggyapot lemez",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-099256_k9pzxs5r.jpg?v=3",
-   "link": "https://epitoanyag.hu/isover-akuplat-10-cm-uveggyapot-lemez-pVUgtMzc0MzE3",
-   "ar": "15 012 Ft",
-   "akcios_ar": "",
-   "marka": "Isover"
-  },
-  {
    "id": "UH-331270",
    "nev": "Cemix 8100 Aquastop Band hajlaterősítő szalag 50 m",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/8100-aquastoptape-50m-3d2_zhjdrjoq.png?v=2",
@@ -41,6 +32,15 @@
    "ar": "60 500 Ft",
    "akcios_ar": "",
    "marka": "Cemix"
+  },
+  {
+   "id": "UH-374317",
+   "nev": "Isover Akuplat+ 10 cm üveggyapot lemez",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-099256_k9pzxs5r.jpg?v=3",
+   "link": "https://epitoanyag.hu/isover-akuplat-10-cm-uveggyapot-lemez-pVUgtMzc0MzE3",
+   "ar": "15 012 Ft",
+   "akcios_ar": "",
+   "marka": "Isover"
   },
   {
    "id": "UH-571065",
@@ -88,15 +88,6 @@
    "marka": "Rockwool"
   },
   {
-   "id": "UH-374446",
-   "nev": "Isover Akuplat+ 15 cm üveggyapot lemez",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-099256_k9pzxs5r.jpg?v=3",
-   "link": "https://epitoanyag.hu/isover-akuplat-15-cm-uveggyapot-lemez-pVUgtMzc0NDQ2",
-   "ar": "13 543 Ft",
-   "akcios_ar": "",
-   "marka": "Isover"
-  },
-  {
    "id": "UH-594271",
    "nev": "Henkel Ceresit CR 90 kristályképző vízszigetelő 25 kg",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-594271_kv79wv3i.jpg?v=3",
@@ -104,6 +95,15 @@
    "ar": "16 630 Ft",
    "akcios_ar": "",
    "marka": "Henkel"
+  },
+  {
+   "id": "UH-374446",
+   "nev": "Isover Akuplat+ 15 cm üveggyapot lemez",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-099256_k9pzxs5r.jpg?v=3",
+   "link": "https://epitoanyag.hu/isover-akuplat-15-cm-uveggyapot-lemez-pVUgtMzc0NDQ2",
+   "ar": "13 543 Ft",
+   "akcios_ar": "",
+   "marka": "Isover"
   },
   {
    "id": "UH-556407",
