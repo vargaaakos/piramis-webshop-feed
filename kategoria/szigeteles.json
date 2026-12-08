@@ -2,9 +2,9 @@
  "kategoria": "Szigetelés",
  "fokategoria": "Építőanyag",
  "slug": "szigeteles",
- "feed_frissitve": "Mon, 07 Dec 2026 13:50:12 GMT",
+ "feed_frissitve": "Tue, 08 Dec 2026 13:50:12 GMT",
  "osszes_termek": 1034,
- "raktaron": 245,
+ "raktaron": 240,
  "termekek": [
   {
    "id": "UH-816976",
@@ -79,11 +79,11 @@
    "marka": "Carboland"
   },
   {
-   "id": "UH-101614",
-   "nev": "Rockwool Airrock HD 10 cm kőzetgyapot hőszigetelő lemez",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-copied-kepkivagas_rrqtcq6t.png?v=3",
-   "link": "https://epitoanyag.hu/rockwool-airrock-hd-10-cm-kozetgyapot-hoszigetelo-lemez-pVUgtMTAxNjE0",
-   "ar": "19 890 Ft",
+   "id": "UH-703110",
+   "nev": "Rockwool Airrock LD Super 10 cm kőzetgyapot hőszigetelő lemez",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-703110-2_lzou8zpy.png?v=3",
+   "link": "https://epitoanyag.hu/rockwool-airrock-ld-super-10-cm-kozetgyapot-hoszigetelo-lemez-pVUgtNzAzMTEw",
+   "ar": "13 824 Ft",
    "akcios_ar": "",
    "marka": "Rockwool"
   },
