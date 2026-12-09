@@ -2,9 +2,9 @@
  "kategoria": "Térburkolat",
  "fokategoria": "Kert",
  "slug": "terburkolat",
- "feed_frissitve": "Tue, 08 Dec 2026 13:50:12 GMT",
+ "feed_frissitve": "Wed, 09 Dec 2026 16:50:12 GMT",
  "osszes_termek": 1107,
- "raktaron": 119,
+ "raktaron": 118,
  "termekek": [
   {
    "id": "UH-002954",
@@ -88,11 +88,11 @@
    "marka": "Cemix"
   },
   {
-   "id": "UH-186740",
-   "nev": "KK Kavics  süllyesztett szegélykő 15x40x20 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-530442_k4oej4s8.png?v=3",
-   "link": "https://epitoanyag.hu/kk-kavics-sullyesztett-szegelyko-15x40x20-cm-pVUgtMTg2NzQw",
-   "ar": "1 170 Ft",
+   "id": "UH-186385",
+   "nev": "KK Kavics járdaszegély vörös 5x100x20 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-186385_k7ox7g7v.png?v=3",
+   "link": "https://epitoanyag.hu/kk-kavics-jardaszegely-voros-5x100x20-cm-pVUgtMTg2Mzg1",
+   "ar": "1 220 Ft",
    "akcios_ar": "",
    "marka": "KK Kavics Beton"
   },

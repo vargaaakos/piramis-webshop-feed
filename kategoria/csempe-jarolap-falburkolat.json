@@ -2,9 +2,9 @@
  "kategoria": "Csempe, járólap, falburkolat",
  "fokategoria": "Belsőépítészet",
  "slug": "csempe-jarolap-falburkolat",
- "feed_frissitve": "Tue, 08 Dec 2026 13:50:12 GMT",
+ "feed_frissitve": "Wed, 09 Dec 2026 16:50:12 GMT",
  "osszes_termek": 250,
- "raktaron": 53,
+ "raktaron": 54,
  "termekek": [
   {
    "id": "UH-351197",
@@ -88,11 +88,11 @@
    "marka": "Saime"
   },
   {
-   "id": "UH-435188",
-   "nev": "Fabrostone címeres tégla 11-es minta - Rustica 1",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-435188_cbdj2ncc.png?v=3",
-   "link": "https://epitoanyag.hu/fabrostone-cimeres-tegla-11-es-minta-rustica-1-pVUgtNDM1MTg4",
-   "ar": "595 Ft",
+   "id": "UH-344839",
+   "nev": "Fabrostone Cortona 3 kültéri falburkoló lap",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-344839_zo2cqs3c.jpg?v=3",
+   "link": "https://epitoanyag.hu/fabrostone-cortona-3-kulteri-falburkolo-lap-pVUgtMzQ0ODM5",
+   "ar": "5 720 Ft",
    "akcios_ar": "",
    "marka": "FabroStone"
   },
