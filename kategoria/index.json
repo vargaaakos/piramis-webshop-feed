@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Mon, 14 Dec 2026 19:50:12 GMT",
- "termek_osszesen": 23819,
+ "feed_frissitve": "Tue, 15 Dec 2026 22:50:12 GMT",
+ "termek_osszesen": 23813,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -27,7 +27,7 @@
    "kategoria": "Munkaruházat, védőfelszerelés",
    "fokategoria": "Barkács",
    "slug": "munkaruhazat-vedofelszereles",
-   "osszes": 196,
+   "osszes": 195,
    "kirakva": 12
   },
   {
@@ -41,7 +41,7 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 713,
+   "osszes": 709,
    "kirakva": 12
   },
   {
@@ -111,7 +111,7 @@
    "kategoria": "Kiegészítők",
    "fokategoria": "Faanyag",
    "slug": "kiegeszitok",
-   "osszes": 168,
+   "osszes": 169,
    "kirakva": 12
   },
   {
@@ -252,7 +252,7 @@
    "fokategoria": "Nyílászáró",
    "slug": "padlasfeljaro",
    "osszes": 14,
-   "kirakva": 4
+   "kirakva": 6
   },
   {
    "kategoria": "Tetőkijárat, tetőkibúvó",
@@ -293,7 +293,7 @@
    "kategoria": "Tetőfedés",
    "fokategoria": "Építőanyag",
    "slug": "tetofedes",
-   "osszes": 3274,
+   "osszes": 3273,
    "kirakva": 12
   },
   {
@@ -307,7 +307,7 @@
    "kategoria": "Vakolat, csemperagasztó, habarcs, cement, szilikon",
    "fokategoria": "Építőanyag",
    "slug": "vakolat-csemperagaszto-habarcs-cement-szilikon",
-   "osszes": 13662,
+   "osszes": 13661,
    "kirakva": 12
   },
   {
