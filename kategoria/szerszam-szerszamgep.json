@@ -2,9 +2,9 @@
  "kategoria": "Szerszám, szerszámgép",
  "fokategoria": "Barkács",
  "slug": "szerszam-szerszamgep",
- "feed_frissitve": "Tue, 15 Dec 2026 22:50:12 GMT",
- "osszes_termek": 709,
- "raktaron": 707,
+ "feed_frissitve": "Wed, 16 Dec 2026 13:50:13 GMT",
+ "osszes_termek": 706,
+ "raktaron": 704,
  "termekek": [
   {
    "id": "HIK-750038",
@@ -52,20 +52,20 @@
    "marka": "Hikoki"
   },
   {
-   "id": "EIN-4511489",
-   "nev": "Einhell 2x 18 V 4,0 Ah Power X-Change Twinpack 2 db akkumulátor",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ein-4511489_c8mtd8rk.jpg?v=2",
-   "link": "https://epitoanyag.hu/einhell-2x-18-v-40-ah-power-x-change-twinpack-2-db-akkumulator-pRUlOLTQ1MTE0ODk_eq1",
-   "ar": "36 740 Ft",
-   "akcios_ar": "",
-   "marka": "Einhell"
-  },
-  {
    "id": "EIN-4174230",
    "nev": "Einhell elektronikus átfolyáskapcsoló",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ein-4174230_bkh4w4n8.jpg?v=3",
    "link": "https://epitoanyag.hu/einhell-elektronikus-atfolyaskapcsolo-pRUlOLTQxNzQyMzA_eq1",
    "ar": "25 440 Ft",
+   "akcios_ar": "",
+   "marka": "Einhell"
+  },
+  {
+   "id": "EIN-4511489",
+   "nev": "Einhell 2x 18 V 4,0 Ah Power X-Change Twinpack 2 db akkumulátor",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ein-4511489_c8mtd8rk.jpg?v=2",
+   "link": "https://epitoanyag.hu/einhell-2x-18-v-40-ah-power-x-change-twinpack-2-db-akkumulator-pRUlOLTQ1MTE0ODk_eq1",
+   "ar": "36 740 Ft",
    "akcios_ar": "",
    "marka": "Einhell"
   },
