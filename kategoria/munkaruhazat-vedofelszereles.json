@@ -2,9 +2,9 @@
  "kategoria": "Munkaruházat, védőfelszerelés",
  "fokategoria": "Barkács",
  "slug": "munkaruhazat-vedofelszereles",
- "feed_frissitve": "Thu, 17 Dec 2026 09:50:12 GMT",
- "osszes_termek": 194,
- "raktaron": 193,
+ "feed_frissitve": "Fri, 18 Dec 2026 09:50:12 GMT",
+ "osszes_termek": 193,
+ "raktaron": 192,
  "termekek": [
   {
    "id": "MGT-ALB-647502-38",
@@ -88,15 +88,6 @@
    "marka": "Kratos"
   },
   {
-   "id": "MWK-4932493109",
-   "nev": "Milwaukee téli sapka, fekete",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/mwk-4932493109_76zs4hep.jpg?v=3",
-   "link": "https://epitoanyag.hu/milwaukee-teli-sapka-fekete-pTVdLLTQ5MzI0OTMxMDk_eq1",
-   "ar": "7 750 Ft",
-   "akcios_ar": "",
-   "marka": "Milwaukee"
-  },
-  {
    "id": "MWK-4932493360",
    "nev": "Milwaukee cserélhető, memóriahabos füldugó készlet L4 RLEPB-hez, 5 pár, M",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/mwk-4932493360_myyqwurh.jpg?v=3",
@@ -111,6 +102,15 @@
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/mwk-4932492068_iemokqqb.jpg?v=3",
    "link": "https://epitoanyag.hu/milwaukee-munkavedelmi-csomag-acsmunka-pTVdLLTQ5MzI0OTIwNjg_eq1",
    "ar": "11 430 Ft",
+   "akcios_ar": "",
+   "marka": "Milwaukee"
+  },
+  {
+   "id": "MWK-4932493110",
+   "nev": "Milwaukee téli sapka, szürke",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/mwk-4932493110_aqzf4g7p.jpg?v=3",
+   "link": "https://epitoanyag.hu/milwaukee-teli-sapka-szurke-pTVdLLTQ5MzI0OTMxMTA_eq1",
+   "ar": "6 210 Ft",
    "akcios_ar": "",
    "marka": "Milwaukee"
   }
