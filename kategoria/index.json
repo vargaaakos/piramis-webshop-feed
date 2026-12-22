@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Mon, 21 Dec 2026 10:50:11 GMT",
- "termek_osszesen": 23791,
+ "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
+ "termek_osszesen": 23780,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -41,7 +41,7 @@
    "kategoria": "Szerszám, szerszámgép",
    "fokategoria": "Barkács",
    "slug": "szerszam-szerszamgep",
-   "osszes": 702,
+   "osszes": 700,
    "kirakva": 12
   },
   {
@@ -111,7 +111,7 @@
    "kategoria": "Kiegészítők",
    "fokategoria": "Faanyag",
    "slug": "kiegeszitok",
-   "osszes": 169,
+   "osszes": 167,
    "kirakva": 12
   },
   {
@@ -223,7 +223,7 @@
    "kategoria": "Vízelvezetés",
    "fokategoria": "Kert",
    "slug": "vizelvezetes",
-   "osszes": 312,
+   "osszes": 305,
    "kirakva": 12
   },
   {
