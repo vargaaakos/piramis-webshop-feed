@@ -2,9 +2,9 @@
  "kategoria": "Ereszcsatorna",
  "fokategoria": "Építőanyag",
  "slug": "ereszcsatorna",
- "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
+ "feed_frissitve": "Wed, 23 Dec 2026 09:50:13 GMT",
  "osszes_termek": 577,
- "raktaron": 122,
+ "raktaron": 125,
  "termekek": [
   {
    "id": "CF149133-KURZ-7016",
@@ -30,6 +30,15 @@
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/karmantyu-barna_su98s8i6.jpg?v=3",
    "link": "https://epitoanyag.hu/galeco-pvc-050-barna-karmantyu-pR0FMLVNQMDUwLVYtTVU_eq1",
    "ar": "855 Ft",
+   "akcios_ar": "",
+   "marka": "Galeco"
+  },
+  {
+   "id": "GAL-PP-A-LISTJ",
+   "nev": "Galeco Decor \"J\" profil, grafit 400 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/j-grafit_s0yn1rz5.jpg?v=3",
+   "link": "https://epitoanyag.hu/galeco-decor-j-profil-grafit-400-cm-pR0FMLVBQLUEtTElTVEo_eq1",
+   "ar": "3 010 Ft",
    "akcios_ar": "",
    "marka": "Galeco"
   },
@@ -61,6 +70,15 @@
    "marka": "Galeco"
   },
   {
+   "id": "GAL-PPDEC-O-PELNA",
+   "nev": "Galeco Decor panel zárt, dió, 400x29,5 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/zart-dio_hjv0t4pm.jpg?v=3",
+   "link": "https://epitoanyag.hu/galeco-decor-panel-zart-dio-400x295-cm-pR0FMLVBQREVDLU8tUEVMTkE_eq1",
+   "ar": "9 325 Ft",
+   "akcios_ar": "",
+   "marka": "Galeco"
+  },
+  {
    "id": "CF149133-KURZ-3016",
    "nev": "Colorferr 33 acél, hajlított csatornavas, téglavörös",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/cf149133-kurz-3016_rh3cl2jz.png?v=3",
@@ -88,29 +106,11 @@
    "marka": "Galeco"
   },
   {
-   "id": "CF149133-KURZ-E-3016",
-   "nev": "Colorferr acél 33 csatornatartó egyenes, rövid 20 cm RAL 3016 téglavörös",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/cf149133-kurz-e-3016_bnegm9wl.png?v=3",
-   "link": "https://epitoanyag.hu/colorferr-acel-33-csatornatarto-egyenes-rovid-20-cm-ral-3016-teglavoros-pQ0YxNDkxMzMtS1VSWi1FLTMwMTY_eq1",
-   "ar": "1 070 Ft",
-   "akcios_ar": "",
-   "marka": "Colorferr"
-  },
-  {
-   "id": "CF123776",
-   "nev": "Colorferr 25 horganyzott hattyúnyak",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-csathorg25hattyu25_h7afpft1.jpg?v=3",
-   "link": "https://epitoanyag.hu/colorferr-25-horganyzott-hattyunyak-pQ0YxMjM3NzY_eq1",
-   "ar": "1 500 Ft",
-   "akcios_ar": "",
-   "marka": "Colorferr"
-  },
-  {
-   "id": "GAL-SP100-V-KO045",
-   "nev": "Galeco PVC 100 barna csőív 45°",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/csoiv-45barna_aa9lwei2.jpg?v=3",
-   "link": "https://epitoanyag.hu/galeco-pvc-100-barna-csoiv-45-pR0FMLVNQMTAwLVYtS08wNDU_eq1",
-   "ar": "1 905 Ft",
+   "id": "GAL-PPSID-A-PELNA",
+   "nev": "Galeco Decor panel zárt, grafit, 400x29,5 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/zart-grafit_eo8gw76q.jpg?v=3",
+   "link": "https://epitoanyag.hu/galeco-decor-panel-zart-grafit-400x295-cm-pR0FMLVBQU0lELUEtUEVMTkE_eq1",
+   "ar": "8 175 Ft",
    "akcios_ar": "",
    "marka": "Galeco"
   }

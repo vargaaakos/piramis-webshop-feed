@@ -2,18 +2,18 @@
  "kategoria": "Fürdőszoba, szaniter",
  "fokategoria": "Belsőépítészet",
  "slug": "furdoszoba-szaniter",
- "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
+ "feed_frissitve": "Wed, 23 Dec 2026 09:50:13 GMT",
  "osszes_termek": 28,
- "raktaron": 5,
+ "raktaron": 7,
  "termekek": [
   {
-   "id": "UH-351031",
-   "nev": "Roca The Gap Clean Rim fali wc-csésze",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-351031_k1qwlxal.jpeg?v=3",
-   "link": "https://epitoanyag.hu/roca-the-gap-clean-rim-fali-wc-csesze-pVUgtMzUxMDMx",
-   "ar": "78 390 Ft",
+   "id": "UH-709956",
+   "nev": "Grohe Skate Air WC nyomólap, króm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-056939_kwizbd4m.jpg?v=3",
+   "link": "https://epitoanyag.hu/grohe-skate-air-wc-nyomolap-krom-pVUgtNzA5OTU2",
+   "ar": "17 480 Ft",
    "akcios_ar": "",
-   "marka": "Roca"
+   "marka": "Grohe"
   },
   {
    "id": "UH-195249",
@@ -34,11 +34,29 @@
    "marka": "Alföldi"
   },
   {
+   "id": "UH-351031",
+   "nev": "Roca The Gap Clean Rim fali wc-csésze",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-351031_k1qwlxal.jpeg?v=3",
+   "link": "https://epitoanyag.hu/roca-the-gap-clean-rim-fali-wc-csesze-pVUgtMzUxMDMx",
+   "ar": "78 390 Ft",
+   "akcios_ar": "",
+   "marka": "Roca"
+  },
+  {
    "id": "UH-185801",
    "nev": "Roca The Gap fehér WC ülőke, fedéllel, krómozott zsanérokkal",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-185801_qw59ikkp.jpeg?v=3",
    "link": "https://epitoanyag.hu/roca-the-gap-feher-wc-uloke-fedellel-kromozott-zsanerokkal-pVUgtMTg1ODAx",
    "ar": "22 760 Ft",
+   "akcios_ar": "",
+   "marka": "Roca"
+  },
+  {
+   "id": "UH-725061",
+   "nev": "Roca The Gap Square Supralit WC-ülőke lecsapódásgátlóval",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-185801_iglzdnez.jpeg?v=2",
+   "link": "https://epitoanyag.hu/roca-the-gap-square-supralit-wc-uloke-lecsapodasgatloval-pVUgtNzI1MDYx",
+   "ar": "16 890 Ft",
    "akcios_ar": "",
    "marka": "Roca"
   },

@@ -2,9 +2,9 @@
  "kategoria": "Csempe, járólap, falburkolat",
  "fokategoria": "Belsőépítészet",
  "slug": "csempe-jarolap-falburkolat",
- "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
- "osszes_termek": 250,
- "raktaron": 54,
+ "feed_frissitve": "Wed, 23 Dec 2026 09:50:13 GMT",
+ "osszes_termek": 252,
+ "raktaron": 56,
  "termekek": [
   {
    "id": "UH-351197",
@@ -16,15 +16,6 @@
    "marka": "FabroStone"
   },
   {
-   "id": "STE-STP-CRE003-1",
-   "nev": "Stegu Creta 3 beltéri falburkoló lap",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ste-stp-cre003-1_ls5zfoa4.jpg?v=3",
-   "link": "https://epitoanyag.hu/stegu-creta-3-belteri-falburkolo-lap-pU1RFLVNUUC1DUkUwMDMtMQ_eq2",
-   "ar": "11 410 Ft",
-   "akcios_ar": "",
-   "marka": "Stegu"
-  },
-  {
    "id": "UH-580402",
    "nev": "Ragno Rewind Corda 3D strukturált fali csempe, homok 25x76 cm",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-193315_viu3000e.png?v=3",
@@ -32,6 +23,15 @@
    "ar": "15 937 Ft",
    "akcios_ar": "",
    "marka": "Ragno"
+  },
+  {
+   "id": "STE-STP-CRE003-1",
+   "nev": "Stegu Creta 3 beltéri falburkoló lap",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/ste-stp-cre003-1_ls5zfoa4.jpg?v=3",
+   "link": "https://epitoanyag.hu/stegu-creta-3-belteri-falburkolo-lap-pU1RFLVNUUC1DUkUwMDMtMQ_eq2",
+   "ar": "11 410 Ft",
+   "akcios_ar": "",
+   "marka": "Stegu"
   },
   {
    "id": "UH-780476",
@@ -61,6 +61,15 @@
    "marka": "FabroStone"
   },
   {
+   "id": "UH-437341",
+   "nev": "Ragno Rewind Polvere fali csempe, világosszürke 25x76 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-437341_edsq167g.png?v=3",
+   "link": "https://epitoanyag.hu/ragno-rewind-polvere-fali-csempe-vilagosszurke-25x76-cm-pVUgtNDM3MzQx",
+   "ar": "15 424 Ft",
+   "akcios_ar": "",
+   "marka": "Ragno"
+  },
+  {
    "id": "UH-389641",
    "nev": "Fabrostone Lisszabon 1 beltéri sarokelem",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-389641_dz2m3l8w.jpg?v=3",
@@ -68,15 +77,6 @@
    "ar": "9 435 Ft",
    "akcios_ar": "",
    "marka": "FabroStone"
-  },
-  {
-   "id": "UH-456888",
-   "nev": "Ragno Rewind Tortora 3D strukturált fali csempe, barna 25x50 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-456888_ucm4na03.jpg?v=3",
-   "link": "https://epitoanyag.hu/ragno-rewind-tortora-3d-strukturalt-fali-csempe-barna-25x50-cm-pVUgtNDU2ODg4",
-   "ar": "13 706 Ft",
-   "akcios_ar": "",
-   "marka": "Ragno"
   },
   {
    "id": "SAI-7675775",
@@ -97,6 +97,15 @@
    "marka": "FabroStone"
   },
   {
+   "id": "UH-456888",
+   "nev": "Ragno Rewind Tortora 3D strukturált fali csempe, barna 25x50 cm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-456888_ucm4na03.jpg?v=3",
+   "link": "https://epitoanyag.hu/ragno-rewind-tortora-3d-strukturalt-fali-csempe-barna-25x50-cm-pVUgtNDU2ODg4",
+   "ar": "13 706 Ft",
+   "akcios_ar": "",
+   "marka": "Ragno"
+  },
+  {
    "id": "UH-344912",
    "nev": "Fabrostone Madrid 1 beltéri sarokelem",
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-344912_h4u2px55.jpg?v=3",
@@ -104,15 +113,6 @@
    "ar": "9 435 Ft",
    "akcios_ar": "",
    "marka": "FabroStone"
-  },
-  {
-   "id": "UH-471199",
-   "nev": "Ragno Rewind Vanilla 3D strukturált dekor fali csempe, bézs 25x76 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/uh-471199_o07z6gll.png?v=3",
-   "link": "https://epitoanyag.hu/ragno-rewind-vanilla-3d-strukturalt-dekor-fali-csempe-bezs-25x76-cm-pVUgtNDcxMTk5",
-   "ar": "15 937 Ft",
-   "akcios_ar": "",
-   "marka": "Ragno"
   }
  ]
 }

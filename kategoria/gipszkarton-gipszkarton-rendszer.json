@@ -2,9 +2,9 @@
  "kategoria": "Gipszkarton, gipszkarton rendszer",
  "fokategoria": "Belsőépítészet",
  "slug": "gipszkarton-gipszkarton-rendszer",
- "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
- "osszes_termek": 334,
- "raktaron": 120,
+ "feed_frissitve": "Wed, 23 Dec 2026 09:50:13 GMT",
+ "osszes_termek": 335,
+ "raktaron": 118,
  "termekek": [
   {
    "id": "UH-731120",
@@ -25,13 +25,13 @@
    "marka": "Egyéb"
   },
   {
-   "id": "UH-739884",
-   "nev": "Rigips Blue Acoustic RF 120x200x1,25 cm hanggátló-tűzgátló gipszkartonlap",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-001628_knsdk1si.jpg?v=3",
-   "link": "https://epitoanyag.hu/rigips-blue-acoustic-rf-120x200x125-cm-hanggatlo-tuzgatlo-gipszkartonlap-pVUgtNzM5ODg0",
-   "ar": "4 490 Ft",
+   "id": "UH-495611",
+   "nev": "Knauf Csak Neked normál gipszkarton építőlemez 1200x2000x12,5 mm",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-471391_cjl9nvw9.jpg?v=4",
+   "link": "https://epitoanyag.hu/knauf-csak-neked-normal-gipszkarton-epitolemez-1200x2000x125-mm-pVUgtNDk1NjEx",
+   "ar": "2 370 Ft",
    "akcios_ar": "",
-   "marka": "Rigips"
+   "marka": "Knauf"
   },
   {
    "id": "UH-744093",
@@ -61,11 +61,11 @@
    "marka": "Egyéb"
   },
   {
-   "id": "UH-739885",
-   "nev": "Rigips Blue Acoustic RFI 120x200x1,25 cm hanggátló-tűzgátló impregnált gipszkartonlap",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-001627_0qzww6js.png?v=3",
-   "link": "https://epitoanyag.hu/rigips-blue-acoustic-rfi-120x200x125-cm-hanggatlo-tuzgatlo-impregnalt-gipszkartonlap-pVUgtNzM5ODg1",
-   "ar": "4 990 Ft",
+   "id": "UH-739884",
+   "nev": "Rigips Blue Acoustic RF 120x200x1,25 cm hanggátló-tűzgátló gipszkartonlap",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-001628_knsdk1si.jpg?v=3",
+   "link": "https://epitoanyag.hu/rigips-blue-acoustic-rf-120x200x125-cm-hanggatlo-tuzgatlo-gipszkartonlap-pVUgtNzM5ODg0",
+   "ar": "4 490 Ft",
    "akcios_ar": "",
    "marka": "Rigips"
   },
@@ -97,11 +97,11 @@
    "marka": "DK"
   },
   {
-   "id": "UH-810425",
-   "nev": "Rigips RBI Impregnált gipszkarton lap 120x200x1,25 cm",
-   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-001791_671s7yke.jpg?v=2",
-   "link": "https://epitoanyag.hu/rigips-rbi-impregnalt-gipszkarton-lap-120x200x125-cm-pVUgtODEwNDI1",
-   "ar": "3 790 Ft",
+   "id": "UH-739885",
+   "nev": "Rigips Blue Acoustic RFI 120x200x1,25 cm hanggátló-tűzgátló impregnált gipszkartonlap",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/copied-uh-001627_0qzww6js.png?v=3",
+   "link": "https://epitoanyag.hu/rigips-blue-acoustic-rfi-120x200x125-cm-hanggatlo-tuzgatlo-impregnalt-gipszkartonlap-pVUgtNzM5ODg1",
+   "ar": "4 990 Ft",
    "akcios_ar": "",
    "marka": "Rigips"
   },

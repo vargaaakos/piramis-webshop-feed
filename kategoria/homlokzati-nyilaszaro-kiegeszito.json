@@ -2,10 +2,19 @@
  "kategoria": "Homlokzati nyílászáró kiegészítő",
  "fokategoria": "Nyílászáró",
  "slug": "homlokzati-nyilaszaro-kiegeszito",
- "feed_frissitve": "Tue, 22 Dec 2026 09:50:11 GMT",
- "osszes_termek": 3,
- "raktaron": 3,
+ "feed_frissitve": "Wed, 23 Dec 2026 09:50:13 GMT",
+ "osszes_termek": 6,
+ "raktaron": 6,
  "termekek": [
+  {
+   "id": "O-ES7025TF",
+   "nev": "EkoSun 70 toktoldó 25 mm, fehér",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/o-es7025tf_ntwzp2np.png?v=3",
+   "link": "https://epitoanyag.hu/ekosun-70-toktoldo-25-mm-feher-pTy1FUzcwMjVURg_eq2",
+   "ar": "12 610 Ft",
+   "akcios_ar": "",
+   "marka": "Egyéb"
+  },
   {
    "id": "O-ES7040TF",
    "nev": "EkoSun 70 toktoldó 40 mm, fehér",
@@ -21,6 +30,24 @@
    "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/o-eshsf_mkp8pask.png?v=3",
    "link": "https://epitoanyag.hu/ekosun-h-sorolo-feher-pTy1FU0hTRg_eq2",
    "ar": "15 795 Ft",
+   "akcios_ar": "",
+   "marka": "Egyéb"
+  },
+  {
+   "id": "O-GE30TF",
+   "nev": "GreenEvolution 76 toktoldó 30 mm, fehér",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/o-ge30tf_fsydvbmz.png?v=3",
+   "link": "https://epitoanyag.hu/greenevolution-76-toktoldo-30-mm-feher-pTy1HRTMwVEY_eq1",
+   "ar": "19 920 Ft",
+   "akcios_ar": "",
+   "marka": "Egyéb"
+  },
+  {
+   "id": "O-GE60TF",
+   "nev": "GreenEvolution 76 toktoldó 60 mm, fehér",
+   "kep": "https://file.epitoanyag.hu/product_images/955x500/resize/o-ge60tf_skg4ersn.png?v=3",
+   "link": "https://epitoanyag.hu/greenevolution-76-toktoldo-60-mm-feher-pTy1HRTYwVEY_eq1",
+   "ar": "32 820 Ft",
    "akcios_ar": "",
    "marka": "Egyéb"
   },
