@@ -1,6 +1,6 @@
 {
- "feed_frissitve": "Thu, 31 Dec 2026 10:50:12 GMT",
- "termek_osszesen": 23813,
+ "feed_frissitve": "Fri, 01 Jan 2027 10:50:11 GMT",
+ "termek_osszesen": 23812,
  "kategoriak": [
   {
    "kategoria": "Egyéb barkácsáru",
@@ -293,7 +293,7 @@
    "kategoria": "Tetőfedés",
    "fokategoria": "Építőanyag",
    "slug": "tetofedes",
-   "osszes": 3265,
+   "osszes": 3264,
    "kirakva": 12
   },
   {
